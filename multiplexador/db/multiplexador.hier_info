@@ -14,6 +14,19 @@ Se1 => Mux4x1por:m41por.s1
 Sc <= Mux2x1com:m21com.saida
 Sp <= Mux2x1por:m21por.saida
 S4 <= Mux4x1por:m41por.saida
+A1 => tam4Mux2x1por:tam4m21por.iA0
+B1 => tam4Mux2x1por:tam4m21por.iA1
+C1 => tam4Mux2x1por:tam4m21por.iA2
+D1 => tam4Mux2x1por:tam4m21por.iA3
+A2 => tam4Mux2x1por:tam4m21por.iB0
+B2 => tam4Mux2x1por:tam4m21por.iB1
+C2 => tam4Mux2x1por:tam4m21por.iB2
+D2 => tam4Mux2x1por:tam4m21por.iB3
+Sele => tam4Mux2x1por:tam4m21por.s0
+outA <= tam4Mux2x1por:tam4m21por.saida0
+outB <= tam4Mux2x1por:tam4m21por.saida1
+outC <= tam4Mux2x1por:tam4m21por.saida2
+outD <= tam4Mux2x1por:tam4m21por.saida3
 
 
 |multiplexador|Mux2x1com:m21com
@@ -64,5 +77,27 @@ i1 => saida.IN0
 s0 => saida.IN1
 s0 => saida.IN1
 saida <= saida.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|multiplexador|tam4Mux2x1por:tam4m21por
+iA0 => saida0.IN0
+iA1 => saida1.IN0
+iA2 => saida2.IN0
+iA3 => ~NO_FANOUT~
+iB0 => saida0.IN0
+iB1 => saida1.IN0
+iB2 => saida2.IN0
+iB3 => saida3.IN0
+s0 => saida0.IN1
+s0 => saida1.IN1
+s0 => saida2.IN1
+s0 => saida3.IN1
+s0 => saida0.IN1
+s0 => saida1.IN1
+s0 => saida2.IN1
+saida0 <= saida0.DB_MAX_OUTPUT_PORT_TYPE
+saida1 <= saida1.DB_MAX_OUTPUT_PORT_TYPE
+saida2 <= saida2.DB_MAX_OUTPUT_PORT_TYPE
+saida3 <= saida3.DB_MAX_OUTPUT_PORT_TYPE
 
 

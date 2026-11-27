@@ -4,78 +4,78 @@ K3
 cModel Technology
 Z0 dC:\Users\Usuario\Documents\sd\multiplexador\simulation\qsim
 vmultiplexador
-Z1 !s100 IS<`c7`;_@g[jFc6UCRSU0
-Z2 IedhJYW;A;oOh@=][eY?[`0
-Z3 Vz[o9@n6B19J4U87;GiA6E2
-Z4 dC:\Users\Usuario\Documents\sd\multiplexador\simulation\qsim
-Z5 w1794406857
-Z6 8multiplexador.vo
-Z7 Fmultiplexador.vo
+Z1 IWS7_Sm?2mVAF80?cF9@J23
+Z2 Vb=HPBCTo1MD37^Tl:4ZB51
+Z3 dC:\Users\Usuario\Downloads\laboratorio02-main\laboratorio02-main\multiplexador\simulation\qsim
+Z4 w1795791755
+Z5 8multiplexador.vo
+Z6 Fmultiplexador.vo
 L0 31
-Z8 OV;L;10.1d;51
+Z7 OV;L;10.1d;51
 r1
 31
-Z9 !s90 -work|work|multiplexador.vo|
-Z10 o-work work -O0
+Z8 !s90 -work|work|multiplexador.vo|
+Z9 o-work work -O0
 !i10b 1
+Z10 !s100 Vl;0KzA:lVDDDlHmZjmKS3
 !s85 0
-Z11 !s108 1794406858.716000
+Z11 !s108 1795791758.192000
 Z12 !s107 multiplexador.vo|
 !s101 -O0
 vmultiplexador_vlg_check_tst
 !i10b 1
-!s100 95mDz:Y_I8HlX2BEFfC572
-IJlCTQ4L=^1:JU<Z@hH1Zc2
-Z13 Vgn07hRaC0o^VUIALU7_RG2
-R4
-Z14 w1794406856
-Z15 8multiplexador.vt
-Z16 Fmultiplexador.vt
-L0 67
-R8
+!s100 @_Nf4z1zNB;GbYSTBYCX30
+Igg9VDeKilV?dg@T9?o`ei1
+VB_C8Q4K@5[d<_]@nU2W<m2
+R3
+Z13 w1795791754
+Z14 8multiplexador.vt
+Z15 Fmultiplexador.vt
+L0 85
+R7
 r1
 !s85 0
 31
-Z17 !s108 1794406858.864000
-Z18 !s107 multiplexador.vt|
-Z19 !s90 -work|work|multiplexador.vt|
+Z16 !s108 1795791758.391000
+Z17 !s107 multiplexador.vt|
+Z18 !s90 -work|work|multiplexador.vt|
 !s101 -O0
-R10
+R9
 vmultiplexador_vlg_sample_tst
 !i10b 1
-Z20 !s100 7H?zYm7Ygc_c;IIge=5861
-Z21 Ieh38Z9I3SH9>8d9`Y05Yh3
-Z22 Vc23;[C`^dV_DILVF;E>=P2
-R4
+!s100 `1K3o7JT[71XZ_bP[EgfS0
+ICBZBeWWXDEMLcTcl^ImTP1
+V?OB`nP0ZG:a`gn;b3e=Ng0
+R3
+R13
 R14
 R15
-R16
 L0 29
-R8
+R7
 r1
 !s85 0
 31
+R16
 R17
 R18
-R19
 !s101 -O0
-R10
+R9
 vmultiplexador_vlg_vec_tst
 !i10b 1
-!s100 iU8ol^`i^c0?7V<BWC<?A2
-IU0VZH1`3dOnc1AIb1@IG[1
-Z23 VW0?z^n0nDYkc7?1?=:8Ui1
-R4
+!s100 kTlDjYPR2BjzVl^olHmKd0
+I^a:E24YMhah>00b1d[DDQ0
+Z19 VW0?z^n0nDYkc7?1?=:8Ui1
+R3
+R13
 R14
 R15
-R16
-L0 194
-R8
+L0 276
+R7
 r1
 !s85 0
 31
+R16
 R17
 R18
-R19
 !s101 -O0
-R10
+R9
