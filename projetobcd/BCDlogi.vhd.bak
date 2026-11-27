@@ -1,0 +1,21 @@
+library ieee;
+use ieee.std_logic_1164.all;
+
+entity BCDlogi is
+	port(
+		E, a4,a3,a2,a1 : in bit;
+		s6,s5,s4,s3,s2,s1,s0 : out bit
+	);
+end BCDlogi;
+
+architecture behav of BCDlogi is
+	begin
+	s6 <= not(a4 or a3 or a2) or 
+			(not(a4) and a3 and a2 and a1);
+	s5 <= E;
+	s4 <= a4;
+	s3 <= a4;
+	s2 <= a4;
+	s1 <= a4;
+	s0 <= a4;
+end architecture behav;

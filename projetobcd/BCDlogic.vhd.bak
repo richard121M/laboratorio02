@@ -1,0 +1,17 @@
+library ieee;
+use ieee.std_logic_1164.all;
+
+entity BCDlogic is
+	port(
+		A4,A3,A2,A1 : in bit;
+		S6,S5,S4,S3,S2,S1,S0 : out bit
+	);
+end BCDlogic;
+
+architecture behav of BCDlogic is
+	component Mux2x1com is
+		port( i0,i1,s0 : in bit;
+				saida: out bit);
+	end component Mux2x1com;
+	
+end architecture behav;

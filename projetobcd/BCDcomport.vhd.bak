@@ -1,0 +1,17 @@
+library ieee;
+use ieee.std_logic_1164.all;
+
+entity BCDcomport is
+	port(
+		a4,a3,a2,a1 : in bit;
+		s6,s5,s4,s3,s2,s1,s0 : out bit
+	);
+end BCDcomport;
+
+architecture behav of BCDcomport is
+	component Mux2x1com is
+		port( i0,i1,s0 : in bit;
+				saida: out bit);
+	end component Mux2x1com;
+	
+end architecture behav;

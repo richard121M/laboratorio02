@@ -1,0 +1,81 @@
+m255
+K3
+13
+cModel Technology
+Z0 dC:\Users\Usuario\Downloads\laboratorio02-main\laboratorio02-main\projetobcd\simulation\qsim
+vprojetobcd
+Z1 !s100 YMaE>6H;LCP3ljRUjTiI42
+Z2 IVEC[8<J_WG=WNU65fd]_71
+Z3 VZZQ;61:=V7[zkU_3[i=?a2
+Z4 dC:\Users\Usuario\Downloads\laboratorio02-main\laboratorio02-main\projetobcd\simulation\qsim
+Z5 w1795787130
+Z6 8projetobcd.vo
+Z7 Fprojetobcd.vo
+L0 31
+Z8 OV;L;10.1d;51
+r1
+31
+Z9 !s90 -work|work|projetobcd.vo|
+Z10 o-work work -O0
+!i10b 1
+!s85 0
+Z11 !s108 1795787131.545000
+Z12 !s107 projetobcd.vo|
+!s101 -O0
+vprojetobcd_vlg_check_tst
+!i10b 1
+Z13 !s100 I0`1E:QKe657>R;?DzM]Y3
+Z14 I`oDf;G9jV3jL4BFm4KSBP2
+Z15 VG[N;7CaJ1bUT>GKKh@KUG2
+R4
+Z16 w1795787129
+Z17 8projetobcd.vt
+Z18 Fprojetobcd.vt
+L0 67
+R8
+r1
+!s85 0
+31
+Z19 !s108 1795787131.691000
+Z20 !s107 projetobcd.vt|
+Z21 !s90 -work|work|projetobcd.vt|
+!s101 -O0
+R10
+vprojetobcd_vlg_sample_tst
+!i10b 1
+Z22 !s100 XDDOn[SBj;;MD491b2D[a0
+Z23 INNDU:Yjl:[4:QYdL;R5g`2
+Z24 V`TAE;I=@a7XN7L<J6D2LF1
+R4
+R16
+R17
+R18
+L0 29
+R8
+r1
+!s85 0
+31
+R19
+R20
+R21
+!s101 -O0
+R10
+vprojetobcd_vlg_vec_tst
+!i10b 1
+!s100 b3m;lfWGe^5cUgeaf0onT3
+I[HYACc3X2EE>@YI?Q6:Jj0
+Z25 V;6Zb_V;44M:XXTGD>OC=X3
+R4
+R16
+R17
+R18
+Z26 L0 513
+R8
+r1
+!s85 0
+31
+R19
+R20
+R21
+!s101 -O0
+R10

@@ -1,0 +1,689 @@
+// Copyright (C) 1991-2013 Altera Corporation
+// Your use of Altera Corporation's design tools, logic functions 
+// and other software and tools, and its AMPP partner logic 
+// functions, and any output files from any of the foregoing 
+// (including device programming or simulation files), and any 
+// associated documentation or information are expressly subject 
+// to the terms and conditions of the Altera Program License 
+// Subscription Agreement, Altera MegaCore Function License 
+// Agreement, or other applicable license agreement, including, 
+// without limitation, that your use is for the sole purpose of 
+// programming logic devices manufactured by Altera and sold by 
+// Altera or its authorized distributors.  Please refer to the 
+// applicable agreement for further details.
+
+// *****************************************************************************
+// This file contains a Verilog test bench with test vectors .The test vectors  
+// are exported from a vector file in the Quartus Waveform Editor and apply to  
+// the top level entity of the current Quartus project .The user can use this   
+// testbench to simulate his design using a third-party simulation tool .       
+// *****************************************************************************
+// Generated on "11/27/2026 10:45:29"
+                                                                        
+// Verilog Self-Checking Test Bench (with test vectors) for design :    projetobcd
+// 
+// Simulation tool : 3rd Party
+// 
+
+`timescale 1 ps/ 1 ps
+module projetobcd_vlg_sample_tst(
+	A1,
+	A2,
+	A3,
+	A4,
+	Ec,
+	El,
+	sampler_tx
+);
+input  A1;
+input  A2;
+input  A3;
+input  A4;
+input  Ec;
+input  El;
+output sampler_tx;
+
+reg sample;
+time current_time;
+always @(A1 or A2 or A3 or A4 or Ec or El)
+                                                                                
+begin                                                 
+ if ($realtime > 0)                                   
+ begin                                                
+	if ($realtime == 0 || $realtime != current_time)  
+	begin									          
+		if (sample === 1'bx)                          
+			sample = 0;                               
+		else                                          
+			sample = ~sample;                         
+	end										          
+	current_time = $realtime;					      
+ end                                                  
+end                                                   
+
+assign sampler_tx = sample;
+endmodule
+
+module projetobcd_vlg_check_tst (
+	S0,
+	S0L,
+	S1,
+	S1L,
+	S2,
+	S2L,
+	S3,
+	S3L,
+	S4,
+	S4L,
+	S5,
+	S5L,
+	S6,
+	S6L,
+	sampler_rx
+);
+input  S0;
+input  S0L;
+input  S1;
+input  S1L;
+input  S2;
+input  S2L;
+input  S3;
+input  S3L;
+input  S4;
+input  S4L;
+input  S5;
+input  S5L;
+input  S6;
+input  S6L;
+input sampler_rx;
+
+reg  S0_expected;
+reg  S0L_expected;
+reg  S1_expected;
+reg  S1L_expected;
+reg  S2_expected;
+reg  S2L_expected;
+reg  S3_expected;
+reg  S3L_expected;
+reg  S4_expected;
+reg  S4L_expected;
+reg  S5_expected;
+reg  S5L_expected;
+reg  S6_expected;
+reg  S6L_expected;
+
+reg  S0_prev;
+reg  S0L_prev;
+reg  S1_prev;
+reg  S1L_prev;
+reg  S2_prev;
+reg  S2L_prev;
+reg  S3_prev;
+reg  S3L_prev;
+reg  S4_prev;
+reg  S4L_prev;
+reg  S5_prev;
+reg  S5L_prev;
+reg  S6_prev;
+reg  S6L_prev;
+
+reg  S0_expected_prev;
+reg  S0L_expected_prev;
+reg  S1_expected_prev;
+reg  S1L_expected_prev;
+reg  S2_expected_prev;
+reg  S2L_expected_prev;
+reg  S3_expected_prev;
+reg  S3L_expected_prev;
+reg  S4_expected_prev;
+reg  S4L_expected_prev;
+reg  S5_expected_prev;
+reg  S5L_expected_prev;
+reg  S6_expected_prev;
+reg  S6L_expected_prev;
+
+reg  last_S0_exp;
+reg  last_S0L_exp;
+reg  last_S1_exp;
+reg  last_S1L_exp;
+reg  last_S2_exp;
+reg  last_S2L_exp;
+reg  last_S3_exp;
+reg  last_S3L_exp;
+reg  last_S4_exp;
+reg  last_S4L_exp;
+reg  last_S5_exp;
+reg  last_S5L_exp;
+reg  last_S6_exp;
+reg  last_S6L_exp;
+
+reg trigger;
+
+integer i;
+integer nummismatches;
+
+reg [1:14] on_first_change ;
+
+
+initial
+begin
+trigger = 0;
+i = 0;
+nummismatches = 0;
+on_first_change = 14'b1;
+end
+
+// update real /o prevs
+
+always @(trigger)
+begin
+	S0_prev = S0;
+	S0L_prev = S0L;
+	S1_prev = S1;
+	S1L_prev = S1L;
+	S2_prev = S2;
+	S2L_prev = S2L;
+	S3_prev = S3;
+	S3L_prev = S3L;
+	S4_prev = S4;
+	S4L_prev = S4L;
+	S5_prev = S5;
+	S5L_prev = S5L;
+	S6_prev = S6;
+	S6L_prev = S6L;
+end
+
+// update expected /o prevs
+
+always @(trigger)
+begin
+	S0_expected_prev = S0_expected;
+	S0L_expected_prev = S0L_expected;
+	S1_expected_prev = S1_expected;
+	S1L_expected_prev = S1L_expected;
+	S2_expected_prev = S2_expected;
+	S2L_expected_prev = S2L_expected;
+	S3_expected_prev = S3_expected;
+	S3L_expected_prev = S3L_expected;
+	S4_expected_prev = S4_expected;
+	S4L_expected_prev = S4L_expected;
+	S5_expected_prev = S5_expected;
+	S5L_expected_prev = S5L_expected;
+	S6_expected_prev = S6_expected;
+	S6L_expected_prev = S6L_expected;
+end
+
+
+
+// expected S6
+initial
+begin
+	S6_expected = 1'bX;
+end 
+
+// expected S5
+initial
+begin
+	S5_expected = 1'bX;
+end 
+
+// expected S4
+initial
+begin
+	S4_expected = 1'bX;
+end 
+
+// expected S3
+initial
+begin
+	S3_expected = 1'bX;
+end 
+
+// expected S2
+initial
+begin
+	S2_expected = 1'bX;
+end 
+
+// expected S1
+initial
+begin
+	S1_expected = 1'bX;
+end 
+
+// expected S0
+initial
+begin
+	S0_expected = 1'bX;
+end 
+
+// expected S6L
+initial
+begin
+	S6L_expected = 1'bX;
+end 
+
+// expected S5L
+initial
+begin
+	S5L_expected = 1'bX;
+end 
+
+// expected S4L
+initial
+begin
+	S4L_expected = 1'bX;
+end 
+
+// expected S3L
+initial
+begin
+	S3L_expected = 1'bX;
+end 
+
+// expected S2L
+initial
+begin
+	S2L_expected = 1'bX;
+end 
+
+// expected S1L
+initial
+begin
+	S1L_expected = 1'bX;
+end 
+
+// expected S0L
+initial
+begin
+	S0L_expected = 1'bX;
+end 
+// generate trigger
+always @(S0_expected or S0 or S0L_expected or S0L or S1_expected or S1 or S1L_expected or S1L or S2_expected or S2 or S2L_expected or S2L or S3_expected or S3 or S3L_expected or S3L or S4_expected or S4 or S4L_expected or S4L or S5_expected or S5 or S5L_expected or S5L or S6_expected or S6 or S6L_expected or S6L)
+begin
+	trigger <= ~trigger;
+end
+
+always @(posedge sampler_rx or negedge sampler_rx)
+begin
+`ifdef debug_tbench
+	$display("Scanning pattern %d @time = %t",i,$realtime );
+	i = i + 1;
+	$display("| expected S0 = %b | expected S0L = %b | expected S1 = %b | expected S1L = %b | expected S2 = %b | expected S2L = %b | expected S3 = %b | expected S3L = %b | expected S4 = %b | expected S4L = %b | expected S5 = %b | expected S5L = %b | expected S6 = %b | expected S6L = %b | ",S0_expected_prev,S0L_expected_prev,S1_expected_prev,S1L_expected_prev,S2_expected_prev,S2L_expected_prev,S3_expected_prev,S3L_expected_prev,S4_expected_prev,S4L_expected_prev,S5_expected_prev,S5L_expected_prev,S6_expected_prev,S6L_expected_prev);
+	$display("| real S0 = %b | real S0L = %b | real S1 = %b | real S1L = %b | real S2 = %b | real S2L = %b | real S3 = %b | real S3L = %b | real S4 = %b | real S4L = %b | real S5 = %b | real S5L = %b | real S6 = %b | real S6L = %b | ",S0_prev,S0L_prev,S1_prev,S1L_prev,S2_prev,S2L_prev,S3_prev,S3L_prev,S4_prev,S4L_prev,S5_prev,S5L_prev,S6_prev,S6L_prev);
+`endif
+	if (
+		( S0_expected_prev !== 1'bx ) && ( S0_prev !== S0_expected_prev )
+		&& ((S0_expected_prev !== last_S0_exp) ||
+			on_first_change[1])
+	)
+	begin
+		$display ("ERROR! Vector Mismatch for output port S0 :: @time = %t",  $realtime);
+		$display ("     Expected value = %b", S0_expected_prev);
+		$display ("     Real value = %b", S0_prev);
+		nummismatches = nummismatches + 1;
+		on_first_change[1] = 1'b0;
+		last_S0_exp = S0_expected_prev;
+	end
+	if (
+		( S0L_expected_prev !== 1'bx ) && ( S0L_prev !== S0L_expected_prev )
+		&& ((S0L_expected_prev !== last_S0L_exp) ||
+			on_first_change[2])
+	)
+	begin
+		$display ("ERROR! Vector Mismatch for output port S0L :: @time = %t",  $realtime);
+		$display ("     Expected value = %b", S0L_expected_prev);
+		$display ("     Real value = %b", S0L_prev);
+		nummismatches = nummismatches + 1;
+		on_first_change[2] = 1'b0;
+		last_S0L_exp = S0L_expected_prev;
+	end
+	if (
+		( S1_expected_prev !== 1'bx ) && ( S1_prev !== S1_expected_prev )
+		&& ((S1_expected_prev !== last_S1_exp) ||
+			on_first_change[3])
+	)
+	begin
+		$display ("ERROR! Vector Mismatch for output port S1 :: @time = %t",  $realtime);
+		$display ("     Expected value = %b", S1_expected_prev);
+		$display ("     Real value = %b", S1_prev);
+		nummismatches = nummismatches + 1;
+		on_first_change[3] = 1'b0;
+		last_S1_exp = S1_expected_prev;
+	end
+	if (
+		( S1L_expected_prev !== 1'bx ) && ( S1L_prev !== S1L_expected_prev )
+		&& ((S1L_expected_prev !== last_S1L_exp) ||
+			on_first_change[4])
+	)
+	begin
+		$display ("ERROR! Vector Mismatch for output port S1L :: @time = %t",  $realtime);
+		$display ("     Expected value = %b", S1L_expected_prev);
+		$display ("     Real value = %b", S1L_prev);
+		nummismatches = nummismatches + 1;
+		on_first_change[4] = 1'b0;
+		last_S1L_exp = S1L_expected_prev;
+	end
+	if (
+		( S2_expected_prev !== 1'bx ) && ( S2_prev !== S2_expected_prev )
+		&& ((S2_expected_prev !== last_S2_exp) ||
+			on_first_change[5])
+	)
+	begin
+		$display ("ERROR! Vector Mismatch for output port S2 :: @time = %t",  $realtime);
+		$display ("     Expected value = %b", S2_expected_prev);
+		$display ("     Real value = %b", S2_prev);
+		nummismatches = nummismatches + 1;
+		on_first_change[5] = 1'b0;
+		last_S2_exp = S2_expected_prev;
+	end
+	if (
+		( S2L_expected_prev !== 1'bx ) && ( S2L_prev !== S2L_expected_prev )
+		&& ((S2L_expected_prev !== last_S2L_exp) ||
+			on_first_change[6])
+	)
+	begin
+		$display ("ERROR! Vector Mismatch for output port S2L :: @time = %t",  $realtime);
+		$display ("     Expected value = %b", S2L_expected_prev);
+		$display ("     Real value = %b", S2L_prev);
+		nummismatches = nummismatches + 1;
+		on_first_change[6] = 1'b0;
+		last_S2L_exp = S2L_expected_prev;
+	end
+	if (
+		( S3_expected_prev !== 1'bx ) && ( S3_prev !== S3_expected_prev )
+		&& ((S3_expected_prev !== last_S3_exp) ||
+			on_first_change[7])
+	)
+	begin
+		$display ("ERROR! Vector Mismatch for output port S3 :: @time = %t",  $realtime);
+		$display ("     Expected value = %b", S3_expected_prev);
+		$display ("     Real value = %b", S3_prev);
+		nummismatches = nummismatches + 1;
+		on_first_change[7] = 1'b0;
+		last_S3_exp = S3_expected_prev;
+	end
+	if (
+		( S3L_expected_prev !== 1'bx ) && ( S3L_prev !== S3L_expected_prev )
+		&& ((S3L_expected_prev !== last_S3L_exp) ||
+			on_first_change[8])
+	)
+	begin
+		$display ("ERROR! Vector Mismatch for output port S3L :: @time = %t",  $realtime);
+		$display ("     Expected value = %b", S3L_expected_prev);
+		$display ("     Real value = %b", S3L_prev);
+		nummismatches = nummismatches + 1;
+		on_first_change[8] = 1'b0;
+		last_S3L_exp = S3L_expected_prev;
+	end
+	if (
+		( S4_expected_prev !== 1'bx ) && ( S4_prev !== S4_expected_prev )
+		&& ((S4_expected_prev !== last_S4_exp) ||
+			on_first_change[9])
+	)
+	begin
+		$display ("ERROR! Vector Mismatch for output port S4 :: @time = %t",  $realtime);
+		$display ("     Expected value = %b", S4_expected_prev);
+		$display ("     Real value = %b", S4_prev);
+		nummismatches = nummismatches + 1;
+		on_first_change[9] = 1'b0;
+		last_S4_exp = S4_expected_prev;
+	end
+	if (
+		( S4L_expected_prev !== 1'bx ) && ( S4L_prev !== S4L_expected_prev )
+		&& ((S4L_expected_prev !== last_S4L_exp) ||
+			on_first_change[10])
+	)
+	begin
+		$display ("ERROR! Vector Mismatch for output port S4L :: @time = %t",  $realtime);
+		$display ("     Expected value = %b", S4L_expected_prev);
+		$display ("     Real value = %b", S4L_prev);
+		nummismatches = nummismatches + 1;
+		on_first_change[10] = 1'b0;
+		last_S4L_exp = S4L_expected_prev;
+	end
+	if (
+		( S5_expected_prev !== 1'bx ) && ( S5_prev !== S5_expected_prev )
+		&& ((S5_expected_prev !== last_S5_exp) ||
+			on_first_change[11])
+	)
+	begin
+		$display ("ERROR! Vector Mismatch for output port S5 :: @time = %t",  $realtime);
+		$display ("     Expected value = %b", S5_expected_prev);
+		$display ("     Real value = %b", S5_prev);
+		nummismatches = nummismatches + 1;
+		on_first_change[11] = 1'b0;
+		last_S5_exp = S5_expected_prev;
+	end
+	if (
+		( S5L_expected_prev !== 1'bx ) && ( S5L_prev !== S5L_expected_prev )
+		&& ((S5L_expected_prev !== last_S5L_exp) ||
+			on_first_change[12])
+	)
+	begin
+		$display ("ERROR! Vector Mismatch for output port S5L :: @time = %t",  $realtime);
+		$display ("     Expected value = %b", S5L_expected_prev);
+		$display ("     Real value = %b", S5L_prev);
+		nummismatches = nummismatches + 1;
+		on_first_change[12] = 1'b0;
+		last_S5L_exp = S5L_expected_prev;
+	end
+	if (
+		( S6_expected_prev !== 1'bx ) && ( S6_prev !== S6_expected_prev )
+		&& ((S6_expected_prev !== last_S6_exp) ||
+			on_first_change[13])
+	)
+	begin
+		$display ("ERROR! Vector Mismatch for output port S6 :: @time = %t",  $realtime);
+		$display ("     Expected value = %b", S6_expected_prev);
+		$display ("     Real value = %b", S6_prev);
+		nummismatches = nummismatches + 1;
+		on_first_change[13] = 1'b0;
+		last_S6_exp = S6_expected_prev;
+	end
+	if (
+		( S6L_expected_prev !== 1'bx ) && ( S6L_prev !== S6L_expected_prev )
+		&& ((S6L_expected_prev !== last_S6L_exp) ||
+			on_first_change[14])
+	)
+	begin
+		$display ("ERROR! Vector Mismatch for output port S6L :: @time = %t",  $realtime);
+		$display ("     Expected value = %b", S6L_expected_prev);
+		$display ("     Real value = %b", S6L_prev);
+		nummismatches = nummismatches + 1;
+		on_first_change[14] = 1'b0;
+		last_S6L_exp = S6L_expected_prev;
+	end
+
+	trigger <= ~trigger;
+end
+initial 
+
+begin 
+$timeformat(-12,3," ps",6);
+#1000000;
+if (nummismatches > 0)
+	$display ("%d mismatched vectors : Simulation failed !",nummismatches);
+else
+	$display ("Simulation passed !");
+$finish;
+end 
+endmodule
+
+module projetobcd_vlg_vec_tst();
+// constants                                           
+// general purpose registers
+reg A1;
+reg A2;
+reg A3;
+reg A4;
+reg Ec;
+reg El;
+// wires                                               
+wire S0;
+wire S0L;
+wire S1;
+wire S1L;
+wire S2;
+wire S2L;
+wire S3;
+wire S3L;
+wire S4;
+wire S4L;
+wire S5;
+wire S5L;
+wire S6;
+wire S6L;
+
+wire sampler;                             
+
+// assign statements (if any)                          
+projetobcd i1 (
+// port map - connection between master ports and signals/registers   
+	.A1(A1),
+	.A2(A2),
+	.A3(A3),
+	.A4(A4),
+	.Ec(Ec),
+	.El(El),
+	.S0(S0),
+	.S0L(S0L),
+	.S1(S1),
+	.S1L(S1L),
+	.S2(S2),
+	.S2L(S2L),
+	.S3(S3),
+	.S3L(S3L),
+	.S4(S4),
+	.S4L(S4L),
+	.S5(S5),
+	.S5L(S5L),
+	.S6(S6),
+	.S6L(S6L)
+);
+
+// A4
+initial
+begin
+	A4 = 1'b0;
+	A4 = #80000 1'b1;
+	A4 = #80000 1'b0;
+	A4 = #80000 1'b1;
+	A4 = #80000 1'b0;
+end 
+
+// A3
+initial
+begin
+	A3 = 1'b0;
+	A3 = #40000 1'b1;
+	A3 = #40000 1'b0;
+	A3 = #40000 1'b1;
+	A3 = #40000 1'b0;
+	A3 = #40000 1'b1;
+	A3 = #40000 1'b0;
+	A3 = #40000 1'b1;
+	A3 = #40000 1'b0;
+end 
+
+// A2
+initial
+begin
+	A2 = 1'b0;
+	A2 = #20000 1'b1;
+	A2 = #20000 1'b0;
+	A2 = #20000 1'b1;
+	A2 = #20000 1'b0;
+	A2 = #20000 1'b1;
+	A2 = #20000 1'b0;
+	A2 = #20000 1'b1;
+	A2 = #20000 1'b0;
+	A2 = #20000 1'b1;
+	A2 = #20000 1'b0;
+	A2 = #20000 1'b1;
+	A2 = #20000 1'b0;
+	A2 = #20000 1'b1;
+	A2 = #20000 1'b0;
+	A2 = #20000 1'b1;
+	A2 = #20000 1'b0;
+end 
+
+// A1
+initial
+begin
+	A1 = 1'b0;
+	A1 = #10000 1'b1;
+	A1 = #10000 1'b0;
+	A1 = #10000 1'b1;
+	A1 = #10000 1'b0;
+	A1 = #10000 1'b1;
+	A1 = #10000 1'b0;
+	A1 = #10000 1'b1;
+	A1 = #10000 1'b0;
+	A1 = #10000 1'b1;
+	A1 = #10000 1'b0;
+	A1 = #10000 1'b1;
+	A1 = #10000 1'b0;
+	A1 = #10000 1'b1;
+	A1 = #10000 1'b0;
+	A1 = #10000 1'b1;
+	A1 = #10000 1'b0;
+	A1 = #10000 1'b1;
+	A1 = #10000 1'b0;
+	A1 = #10000 1'b1;
+	A1 = #10000 1'b0;
+	A1 = #10000 1'b1;
+	A1 = #10000 1'b0;
+	A1 = #10000 1'b1;
+	A1 = #10000 1'b0;
+	A1 = #10000 1'b1;
+	A1 = #10000 1'b0;
+	A1 = #10000 1'b1;
+	A1 = #10000 1'b0;
+	A1 = #10000 1'b1;
+	A1 = #10000 1'b0;
+	A1 = #10000 1'b1;
+	A1 = #10000 1'b0;
+end 
+
+// Ec
+initial
+begin
+	Ec = 1'b1;
+end 
+
+// El
+initial
+begin
+	El = 1'b1;
+end 
+
+projetobcd_vlg_sample_tst tb_sample (
+	.A1(A1),
+	.A2(A2),
+	.A3(A3),
+	.A4(A4),
+	.Ec(Ec),
+	.El(El),
+	.sampler_tx(sampler)
+);
+
+projetobcd_vlg_check_tst tb_out(
+	.S0(S0),
+	.S0L(S0L),
+	.S1(S1),
+	.S1L(S1L),
+	.S2(S2),
+	.S2L(S2L),
+	.S3(S3),
+	.S3L(S3L),
+	.S4(S4),
+	.S4L(S4L),
+	.S5(S5),
+	.S5L(S5L),
+	.S6(S6),
+	.S6L(S6L),
+	.sampler_rx(sampler)
+);
+endmodule
+
